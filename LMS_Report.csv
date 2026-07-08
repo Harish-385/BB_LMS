@@ -1,0 +1,3 @@
+result_id,student_id,course_id,score,percentage,status,
+1,1,1,9,90.0,PASS,
+2,2,2,7,70.0,PASS,
